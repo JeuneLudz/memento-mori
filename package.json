@@ -1,0 +1,9 @@
+{
+  "name": "memento-mori",
+  "version": "1.0.0",
+  "description": "Serveur de jeu Memento Mori (tactique au tour par tour)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "^8.18.0" }
+}
