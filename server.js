@@ -20,7 +20,7 @@ const MAX_CONNS = 1500;
 const TURN_MS = Number(process.env.TURN_MS) || 120000;  // durée d'un tour (doit être la même que dans le jeu)
 const ROOM_TTL = 4 * 3600 * 1000;  // une salle inactive 4 h est supprimée
 const MAPS = new Set(['clairiere', 'bosquet']);
-const CHARS = new Set(['baba', 'hero']);
+const CHARS = new Set(['baba', 'hero', 'junkie', 'math']);
 const STATUS = new Set(['lobby', 'place', 'play', 'closed']);
 
 // ---------- stockage ----------
